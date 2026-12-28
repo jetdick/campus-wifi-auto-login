@@ -5,7 +5,7 @@
 
 ## 下载与使用
 
-1. 打开 [V1 Release]https://github.com/jetdick/campus-wifi-auto-login/releases/tag/CUMT，在 **Assets** 下载 `CUMT-STU-V1-windows.zip`。
+1. 打开 [V1 Release]https://github.com/jetdick/campus-wifi-auto-login/releases/tag/CUMT   ,在 **Assets** 下载 `CUMT-STU-V1-windows.zip`。
 2. 解压整个压缩包，保留 `校园网自动登录.exe` 和同级的 `_runtime` 目录。
 3. 打开程序，填写校园网账号和密码，选择运营商，点击「保存配置」。
 4. 连接校园网后点击「登录」。如需随 Windows 登录自动检查，勾选「开机监测校园网」。
